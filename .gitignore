@@ -24,3 +24,6 @@ Thumbs.db
 
 data/processed/flowcast_cleaned_observed.csv
 data/processed/flowcast_analysis_ready.csv
+
+# Generated dashboard predictions
+reports/flowcast_generated_30_minute_predictions.csv
