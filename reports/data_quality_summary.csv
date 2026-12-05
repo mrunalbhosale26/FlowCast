@@ -1,0 +1,17 @@
+metric,value
+traffic_raw_rows,178468
+traffic_rows_in_duplicate_groups,3534
+traffic_rows_removed_during_deduplication,1767
+traffic_cleaned_observed_rows,176701
+traffic_analysis_ready_rows,162606
+traffic_rows_excluded_from_analysis_ready,14095
+physical_negative_volume_rows,241
+physical_speed_over_200_rows,237
+physical_occupancy_over_100_rows,234
+weather_rows,10872
+calendar_rows,151
+roads,25
+remaining_core_sensor_missing_values,195
+remaining_weather_missing_values,0
+remaining_congestion_missing_values,0
+duplicate_road_id_timestamp_after_cleaning,0

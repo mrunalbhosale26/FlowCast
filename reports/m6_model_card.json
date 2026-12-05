@@ -1,0 +1,47 @@
+{
+    "model_name": "FlowCast M6 LSTM Traffic Volume Predictor",
+    "model_version": "1.0",
+    "model_type": "LSTM Regression",
+    "framework": "PyTorch",
+    "target": "Traffic volume 30 minutes ahead",
+    "input_sequence_length": 8,
+    "history_duration": "4 hours",
+    "input_features_before_encoding": 60,
+    "input_features_after_encoding": 96,
+    "lstm_hidden_size": 64,
+    "lstm_layers": 1,
+    "dropout": 0.2,
+    "optimizer": "Adam",
+    "loss_function": "Mean Squared Error",
+    "maximum_epochs": 80,
+    "epochs_completed": 80,
+    "best_validation_loss": 3330.8169259818474,
+    "best_validation_rmse": 57.713230077529424,
+    "training_samples": 76578,
+    "validation_samples": 15929,
+    "test_samples": 15948,
+    "common_benchmark_samples": 15948,
+    "test_metrics": {
+        "RMSE": 62.56248743174263,
+        "MAE": 40.24068163863807,
+        "MAPE_percent": 9.212895963633718,
+        "R2": 0.9531524317817849
+    },
+    "benchmark": {
+        "M5_RMSE": 58.46745537614357,
+        "M6_RMSE": 62.56248743174263,
+        "M5_MAE": 39.982332182906944,
+        "M6_MAE": 40.24068163863807,
+        "M5_MAPE": 9.567076607655872,
+        "M6_MAPE": 9.212895963633718,
+        "M5_R2": 0.9590845414445014,
+        "M6_R2": 0.9531524317817849
+    },
+    "device": "CPU",
+    "limitations": [
+        "Only observations with eight continuous 30-minute history steps are included.",
+        "The LSTM has fewer evaluated test observations than the full M5 test set.",
+        "M5 performs better on RMSE, MAE and R2 in the common test comparison.",
+        "The model currently predicts traffic volume only."
+    ]
+}

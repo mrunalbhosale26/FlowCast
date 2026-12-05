@@ -1,0 +1,9 @@
+stage,rows_before,rows_after,rows_changed,notes
+01_schema_type_validation,178468,178468,0,"Schema, required columns and basic data types validated."
+02_duplicate_removal,178468,176701,1767,Duplicate road_id + timestamp records removed; most complete record retained.
+03_outlier_detection,176701,176701,0,Physical and statistical outliers identified; physically invalid values flagged for repair.
+04_missing_value_handling,176701,176701,0,"Short gaps filled from prior observations only, within continuous timestamp sequences and up to four readings. Unresolved values remain missing and affected rows are excluded from the analysis-ready dataset when required."
+05_categorical_harmonisation,176701,176701,0,Weather categories normalised to the controlled vocabulary.
+06_temporal_alignment_merge,176701,176701,0,Hourly weather aligned to 30-minute traffic observations and calendar data merged by date.
+07_feature_engineering,176701,176701,0,"Temporal, exact-timestamp lag and rolling, capacity, weather and event-related features created."
+08_final_validation,176701,162606,14095,Final modelling checks performed; rows lacking required historical features excluded.
